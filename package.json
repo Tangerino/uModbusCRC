@@ -1,0 +1,9 @@
+{
+  "urls": [
+    [
+      "modbus_crc.py",
+      "github:Tangerino/uModbusCRC/modbus_crc.py"
+    ]
+  ],
+  "deps": []
+}

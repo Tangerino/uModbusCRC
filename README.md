@@ -2,6 +2,21 @@
 
 High-performance Modbus CRC16 calculation module with Viper optimization for MicroPython on ESP32.
 
+## 📦 Install
+
+```bash
+mpremote mip install github:Tangerino/uModbusCRC
+```
+
+or, from the REPL of a board that is already online:
+
+```python
+import mip
+mip.install("github:Tangerino/uModbusCRC")
+```
+
+It is a single file, so copying `modbus_crc.py` to the device works too.
+
 ## 🚀 Performance Highlights
 
 - **Up to 4.91x faster** than pure Python on ESP32
